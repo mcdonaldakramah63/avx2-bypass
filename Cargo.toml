@@ -1,0 +1,15 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/avx2-emu-core",
+    "crates/avx2-emu-dll",
+    "crates/avx2-runner",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[workspace.dependencies]
+iced-x86 = "1.21"

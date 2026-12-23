@@ -1,0 +1,4 @@
+/target/
+last_trace.log
+*.pdb
+*.log
